@@ -1,0 +1,11 @@
+# 运行 scripts/ 和 local_guide/ 不需要第三方包。
+# 使用 Python 3.9 或更高。下面这些都来自标准库：
+# argparse、json、pathlib、urllib、subprocess、shutil、ctypes（仅 Windows 读内存）。
+#
+# 不需要执行 pip install。若你的环境坚持安装这个文件，它是空的，不会装入任何包。
+#
+# 可选、本仓库不代为安装：
+# - Ollama：https://ollama.com/download
+#   只有 chat_ollama.py 和 compare_usage.py --ollama 会连接 127.0.0.1:11434。
+# - 模型权重由你自己用 Ollama 拉取。体积以官方库页面显示的为准。
+#   Qwen4 默认包大约 36–37GB，不要把它理解成几个 G。
